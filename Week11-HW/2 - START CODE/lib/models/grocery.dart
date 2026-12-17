@@ -1,8 +1,9 @@
+import 'package:flutter/material.dart';
 import 'package:uuid/uuid.dart';
-import 'dart:ui';
- 
-const uuid = Uuid();
 
+import 'dart:ui';
+
+const uuid = Uuid();
 
 enum GroceryCategory {
   vegetables('Vegetables', Color.fromARGB(255, 0, 255, 128)),
@@ -23,11 +24,8 @@ enum GroceryCategory {
 }
 
 class Grocery {
-  Grocery({
-    required this.name,
-    required this.quantity,
-    required this.category,
-  }) : id = uuid.v4();
+  Grocery({required this.name, required this.quantity, required this.category})
+    : id = uuid.v4();
 
   final String id;
   final String name;
